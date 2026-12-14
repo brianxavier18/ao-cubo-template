@@ -1,0 +1,58 @@
+[
+  {
+    "date": "2026-12-15",
+    "localPath": "C:\\desfoque-ao-cubo",
+    "repo": "brianxavier18/desfoque-ao-cubo",
+    "tag": "v1.3.1",
+    "description": "Desfoque ao Cubo - Privacidade instantanea (CPF, CNPJ, R$, Pix) em qualquer site antes de prints e chamadas.",
+    "published": false
+  },
+  {
+    "date": "2026-12-16",
+    "localPath": "C:\\corretor-opera",
+    "repo": "brianxavier18/correcao-ao-cubo",
+    "tag": "v1.7.0",
+    "description": "Correcao ao Cubo - Corretor ortografico 0ms e formalizador PT-BR para navegadores Chromium e Opera.",
+    "published": false
+  },
+  {
+    "date": "2026-12-22",
+    "localPath": "C:\\calc-ao-cubo",
+    "repo": "brianxavier18/calc-ao-cubo",
+    "tag": "v1.2.0",
+    "description": "Calc ao Cubo - Calculadora inline em qualquer campo de texto com suporte a datas, markup e moedas.",
+    "published": false
+  },
+  {
+    "date": "2026-12-29",
+    "localPath": "C:\\link-ao-cubo",
+    "repo": "brianxavier18/link-ao-cubo",
+    "tag": "v1.0.0",
+    "description": "Link ao Cubo - Raio-X anti-golpe e limpador visual de rastreadores ao passar o mouse.",
+    "published": false
+  },
+  {
+    "date": "2027-01-05",
+    "localPath": "C:\\preco-ao-cubo",
+    "repo": "brianxavier18/preco-ao-cubo",
+    "tag": "v1.0.0",
+    "description": "Preco ao Cubo - Cambio com IOF, horas de trabalho e detector de juros embutidos.",
+    "published": false
+  },
+  {
+    "date": "2027-01-12",
+    "localPath": "C:\\silencio-ao-cubo",
+    "repo": "brianxavier18/silencio-ao-cubo",
+    "tag": "v1.0.0",
+    "description": "Silencio ao Cubo - Pula-silencio automatico via Web Audio API + notas em Markdown.",
+    "published": false
+  },
+  {
+    "date": "2027-01-19",
+    "localPath": "C:\\aba-ao-cubo",
+    "repo": "brianxavier18/aba-ao-cubo",
+    "tag": "v1.0.0",
+    "description": "Aba ao Cubo - Fila de leitura efemera anti-cemiterio de abas com validade automatica.",
+    "published": false
+  }
+]
