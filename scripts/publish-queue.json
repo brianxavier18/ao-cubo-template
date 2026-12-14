@@ -59,8 +59,8 @@
     "date": "2027-01-26",
     "localPath": "C:\\livro-ao-cubo",
     "repo": "brianxavier18/livro-ao-cubo",
-    "tag": "v1.2.0",
-    "description": "Livro ao Cubo - Leitor interativo de 2 paginas para PDF, TXT e Markdown com virada fluida a 60fps.",
+    "tag": "v1.3.0",
+    "description": "Livro ao Cubo - Leitor interativo de 2 paginas para PDF, EPUB (100% offline), TXT e Markdown com sumario e virada 60fps.",
     "published": false
   }
 ]
